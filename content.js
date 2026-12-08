@@ -16,7 +16,7 @@ window.SITE = {
     { label: "Working", html: 'At <strong>Wilya</strong>, taking features from requirements to production.' },
     { label: "Building", html: '<a href="https://www.winningsoninator.com" target="_blank" rel="noopener">WinningSon-inator</a>, an app for logging your daily wins and seeing your progress over time.' },
     { label: "Learning", html: "How AI tools are changing the way software gets built, and using them every day." },
-    { label: "Making", html: 'Reels and little stories at <a href="https://www.instagram.com/habeebdoingthings/" target="_blank" rel="noopener">@habeebdoingthings</a>.' },
+    { label: "Making", html: 'Videos documenting my life on <a href="https://www.youtube.com/@HabeebDoingThings" target="_blank" rel="noopener">YouTube</a>, and reels and little stories on <a href="https://www.instagram.com/habeebdoingthings/" target="_blank" rel="noopener">Instagram</a>.' },
     { label: "Reading", html: "<em>The $100 Startup</em> by Chris Guillebeau." },
   ],
 
